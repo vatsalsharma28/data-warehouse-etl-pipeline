@@ -1,0 +1,41 @@
+product_id,product_name,category,price,cost,supplier
+1,Wireless Bluetooth Headphones,Electronics,81.11,45.0,TechSound Inc
+2,USB-C Charging Cable,Electronics,19.04,8.5,CablePro
+3,Laptop Stand Adjustable,Electronics,48.87,22.0,ErgoDesk
+4,Mechanical Keyboard RGB,Electronics,126.39,65.0,KeyMaster
+5,Wireless Mouse Ergonomic,Electronics,40.94,18.0,ClickTech
+6,4K Webcam HD,Electronics,91.58,42.0,VisionCam
+7,Portable SSD 1TB,Electronics,124.7,70.0,StorageMax
+8,Smart Watch Fitness,Electronics,191.73,110.0,FitGear
+9,Noise Cancelling Earbuds,Electronics,148.82,75.0,AudioWave
+10,Tablet Stand Foldable,Electronics,28.58,12.0,ErgoDesk
+11,Organic Cotton T-Shirt,Clothing,24.29,10.0,GreenWear
+12,Denim Jeans Slim Fit,Clothing,60.02,28.0,DenimCo
+13,Running Shoes Pro,Clothing,85.73,45.0,RunFast
+14,Winter Jacket Insulated,Clothing,126.08,65.0,WarmGear
+15,Yoga Pants Stretch,Clothing,45.66,18.0,FlexFit
+16,Leather Belt Classic,Clothing,35.15,15.0,LeatherCraft
+17,Sunglasses Polarized,Clothing,48.59,20.0,SunStyle
+18,Wool Sweater Knit,Clothing,70.61,32.0,CozyKnit
+19,Stainless Steel Water Bottle,Home & Kitchen,30.92,12.0,HydroLife
+20,Coffee Maker Programmable,Home & Kitchen,76.04,38.0,BrewMaster
+21,Air Fryer 5 Quart,Home & Kitchen,103.05,50.0,KitchenPro
+22,Blender High Speed,Home & Kitchen,71.38,32.0,BlendTech
+23,Non-Stick Cookware Set,Home & Kitchen,147.59,75.0,ChefWare
+24,Robot Vacuum Cleaner,Home & Kitchen,289.65,160.0,CleanBot
+25,Essential Oil Diffuser,Home & Kitchen,36.59,14.0,AromaHome
+26,LED Desk Lamp,Home & Kitchen,39.34,16.0,BrightLight
+27,Memory Foam Pillow,Home & Kitchen,47.95,20.0,SleepWell
+28,Yoga Mat Premium,Sports,33.58,14.0,FitGear
+29,Dumbbell Set 20lb,Sports,62.07,28.0,IronFit
+30,Resistance Bands Kit,Sports,25.25,10.0,FlexFit
+31,Camping Tent 4-Person,Sports,206.13,100.0,OutdoorPro
+32,Hiking Backpack 40L,Sports,81.83,38.0,TrailMax
+33,Bicycle Helmet Safety,Sports,45.15,20.0,SafeRide
+34,Tennis Racket Pro,Sports,94.25,42.0,CourtKing
+35,Soccer Ball Official,Sports,29.63,12.0,GoalSport
+36,Programming Python Book,Books,40.2,18.0,TechBooks
+37,Data Science Handbook,Books,51.64,22.0,TechBooks
+38,Fiction Bestseller Novel,Books,15.17,6.0,PageTurner
+39,Cookbook Mediterranean,Books,31.07,12.0,CulinaryPress
+40,Self-Help Motivation,Books,20.14,8.0,MindPress

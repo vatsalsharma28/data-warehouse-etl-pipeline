@@ -1,0 +1,64 @@
+version: "3.8"
+
+services:
+  etl-pipeline:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: dw-etl-pipeline
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data
+      - ./warehouse:/app/warehouse
+      - ./logs:/app/logs
+    environment:
+      - PYTHONPATH=/app
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import sqlite3; sqlite3.connect('warehouse/warehouse.db').execute('SELECT 1')"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+  # Optional PostgreSQL service for production deployments
+  postgres:
+    image: postgres:15-alpine
+    container_name: dw-postgres
+    profiles:
+      - postgres
+    environment:
+      POSTGRES_DB: sales_warehouse
+      POSTGRES_USER: etl_user
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-changeme}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U etl_user -d sales_warehouse"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ETL runner service (one-shot job)
+  etl-runner:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: dw-etl-runner
+    profiles:
+      - etl
+    volumes:
+      - ./data:/app/data
+      - ./warehouse:/app/warehouse
+      - ./logs:/app/logs
+    environment:
+      - PYTHONPATH=/app
+    command: ["python", "main.py", "--full-refresh", "--analytics"]
+    depends_on:
+      - etl-pipeline
+
+volumes:
+  postgres_data:

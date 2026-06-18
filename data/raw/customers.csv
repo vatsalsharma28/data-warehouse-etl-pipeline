@@ -1,0 +1,121 @@
+customer_id,first_name,last_name,email,city,state,signup_date
+1,Linda,Smith,linda.smith1@email.com,Atlanta,GA,2022-10-09
+2,Jessica,Davis,jessica.davis2@email.com,Phoenix,AZ,2022-04-15
+3,Andrew,Williams,andrew.williams3@email.com,Nashville,TN,2023-03-09
+4,Robert,Smith,robert.smith4@email.com,Chicago,IL,2022-08-12
+5,Joseph,Taylor,joseph.taylor5@email.com,Detroit,MI,2022-01-28
+6,Emily,Miller,emily.miller6@email.com,Miami,FL,2023-10-28
+7,Andrew,Wilson,andrew.wilson7@email.com,San Diego,CA,2023-04-05
+8,Donna,Rodriguez,donna.rodriguez8@email.com,New York,NY,2022-06-13
+9,Margaret,Hernandez,margaret.hernandez9@email.com,Dallas,TX,2022-06-09
+10,Susan,Walker,susan.walker10@email.com,Minneapolis,MN,2022-12-11
+11,Michael,Williams,michael.williams11@email.com,Fort Worth,TX,2022-04-10
+12,Matthew,Ramirez,matthew.ramirez12@email.com,Jacksonville,FL,2023-09-11
+13,Thomas,Sanchez,thomas.sanchez13@email.com,Los Angeles,CA,2023-04-16
+14,Andrew,Brown,andrew.brown14@email.com,Fort Worth,TX,2022-03-22
+15,Emily,Martinez,emily.martinez15@email.com,Portland,OR,2023-09-26
+16,Nancy,Jackson,nancy.jackson16@email.com,San Antonio,TX,2023-12-23
+17,John,Johnson,john.johnson17@email.com,Las Vegas,NV,2022-08-22
+18,Christopher,Williams,christopher.williams18@email.com,San Diego,CA,2022-04-14
+19,Anthony,Rodriguez,anthony.rodriguez19@email.com,Charlotte,NC,2023-10-13
+20,Nancy,Garcia,nancy.garcia20@email.com,Jacksonville,FL,2022-12-30
+21,Susan,Perez,susan.perez21@email.com,Dallas,TX,2023-12-20
+22,John,Martin,john.martin22@email.com,Portland,OR,2022-06-25
+23,Andrew,White,andrew.white23@email.com,San Diego,CA,2022-06-17
+24,Sandra,Gonzalez,sandra.gonzalez24@email.com,Dallas,TX,2023-10-18
+25,Emily,Davis,emily.davis25@email.com,Las Vegas,NV,2022-11-29
+26,Patricia,Davis,patricia.davis26@email.com,Los Angeles,CA,2022-11-20
+27,Betty,Rodriguez,betty.rodriguez27@email.com,Chicago,IL,2022-08-05
+28,Joshua,Lewis,joshua.lewis28@email.com,Miami,FL,2022-11-19
+29,Susan,Lee,susan.lee29@email.com,Seattle,WA,2023-02-10
+30,Sandra,Jones,sandra.jones30@email.com,Dallas,TX,2022-05-23
+31,Jessica,White,jessica.white31@email.com,Boston,MA,2023-07-06
+32,Thomas,White,thomas.white32@email.com,Nashville,TN,2023-03-15
+33,Donna,Gonzalez,donna.gonzalez33@email.com,Jacksonville,FL,2022-08-13
+34,David,Taylor,david.taylor34@email.com,Seattle,WA,2022-04-04
+35,Patricia,Ramirez,patricia.ramirez35@email.com,Houston,TX,2022-06-06
+36,William,Sanchez,william.sanchez36@email.com,Las Vegas,NV,2023-03-09
+37,Kenneth,Williams,kenneth.williams37@email.com,Fort Worth,TX,2023-01-26
+38,Kenneth,Anderson,kenneth.anderson38@email.com,Denver,CO,2022-09-15
+39,Emily,Ramirez,emily.ramirez39@email.com,New York,NY,2023-11-28
+40,Linda,Perez,linda.perez40@email.com,Boston,MA,2022-10-01
+41,Lisa,Brown,lisa.brown41@email.com,San Jose,CA,2023-03-22
+42,William,Anderson,william.anderson42@email.com,New York,NY,2022-09-27
+43,Paul,Harris,paul.harris43@email.com,Philadelphia,PA,2023-06-04
+44,Michael,Ramirez,michael.ramirez44@email.com,Portland,OR,2022-11-02
+45,Paul,Martin,paul.martin45@email.com,San Antonio,TX,2022-06-06
+46,Nancy,Harris,nancy.harris46@email.com,Philadelphia,PA,2023-07-07
+47,Kimberly,Robinson,kimberly.robinson47@email.com,New York,NY,2023-09-06
+48,Daniel,Thomas,daniel.thomas48@email.com,New York,NY,2022-04-25
+49,Nancy,Lewis,nancy.lewis49@email.com,San Jose,CA,2022-09-03
+50,Patricia,Davis,patricia.davis50@email.com,Nashville,TN,2022-03-22
+51,Jennifer,White,jennifer.white51@email.com,Seattle,WA,2022-03-12
+52,Andrew,Harris,andrew.harris52@email.com,Phoenix,AZ,2022-05-12
+53,Steven,Walker,steven.walker53@email.com,Boston,MA,2022-06-19
+54,Thomas,Taylor,thomas.taylor54@email.com,Detroit,MI,2023-03-10
+55,Susan,Robinson,susan.robinson55@email.com,Boston,MA,2023-12-08
+56,Richard,Thompson,richard.thompson56@email.com,San Jose,CA,2023-02-13
+57,Nancy,Anderson,nancy.anderson57@email.com,Denver,CO,2023-04-08
+58,Linda,Davis,linda.davis58@email.com,San Diego,CA,2022-03-07
+59,Lisa,Smith,lisa.smith59@email.com,Nashville,TN,2023-07-22
+60,Joseph,Jackson,joseph.jackson60@email.com,San Diego,CA,2022-01-08
+61,John,Thompson,john.thompson61@email.com,Portland,OR,2022-03-02
+62,Joseph,Williams,joseph.williams62@email.com,Los Angeles,CA,2022-12-05
+63,John,Taylor,john.taylor63@email.com,San Diego,CA,2022-10-13
+64,Ashley,Miller,ashley.miller64@email.com,Boston,MA,2022-05-16
+65,Joshua,Jackson,joshua.jackson65@email.com,Seattle,WA,2022-09-06
+66,Steven,Sanchez,steven.sanchez66@email.com,Columbus,OH,2022-07-14
+67,Michael,Brown,michael.brown67@email.com,Las Vegas,NV,2023-03-18
+68,Matthew,Wilson,matthew.wilson68@email.com,Columbus,OH,2023-04-24
+69,Patricia,Perez,patricia.perez69@email.com,Portland,OR,2023-10-24
+70,Michael,Johnson,michael.johnson70@email.com,Fort Worth,TX,2022-12-14
+71,Michael,Davis,michael.davis71@email.com,San Antonio,TX,2022-07-14
+72,Andrew,Anderson,andrew.anderson72@email.com,Phoenix,AZ,2023-03-09
+73,Barbara,Rodriguez,barbara.rodriguez73@email.com,Charlotte,NC,2022-09-13
+74,John,Anderson,john.anderson74@email.com,Boston,MA,2022-04-11
+75,Patricia,Lee,patricia.lee75@email.com,Boston,MA,2022-01-16
+76,Jennifer,Robinson,jennifer.robinson76@email.com,Minneapolis,MN,2022-08-31
+77,William,Wilson,william.wilson77@email.com,Seattle,WA,2023-05-08
+78,Susan,Ramirez,susan.ramirez78@email.com,Fort Worth,TX,2022-03-02
+79,William,Gonzalez,william.gonzalez79@email.com,New York,NY,2023-02-04
+80,Thomas,Robinson,thomas.robinson80@email.com,Charlotte,NC,2022-10-20
+81,Margaret,Thompson,margaret.thompson81@email.com,Atlanta,GA,2023-07-24
+82,Ashley,Jones,ashley.jones82@email.com,San Antonio,TX,2022-10-31
+83,Susan,Walker,susan.walker83@email.com,Los Angeles,CA,2023-08-17
+84,Andrew,Johnson,andrew.johnson84@email.com,Atlanta,GA,2022-11-18
+85,Patricia,Johnson,patricia.johnson85@email.com,Nashville,TN,2023-05-04
+86,Paul,Robinson,paul.robinson86@email.com,Denver,CO,2022-06-11
+87,Patricia,Walker,patricia.walker87@email.com,Denver,CO,2022-03-24
+88,Barbara,Williams,barbara.williams88@email.com,Detroit,MI,2022-03-11
+89,Jessica,Gonzalez,jessica.gonzalez89@email.com,Houston,TX,2023-08-07
+90,Jessica,Jackson,jessica.jackson90@email.com,Detroit,MI,2022-02-10
+91,Michelle,Williams,michelle.williams91@email.com,Columbus,OH,2023-11-05
+92,Donna,Jackson,donna.jackson92@email.com,Denver,CO,2022-11-20
+93,Thomas,Miller,thomas.miller93@email.com,Las Vegas,NV,2022-11-18
+94,Jessica,Rodriguez,jessica.rodriguez94@email.com,Fort Worth,TX,2022-05-15
+95,Karen,Anderson,karen.anderson95@email.com,Austin,TX,2022-03-16
+96,James,Anderson,james.anderson96@email.com,Detroit,MI,2023-07-31
+97,Michael,Williams,michael.williams97@email.com,Boston,MA,2022-08-07
+98,Paul,Rodriguez,paul.rodriguez98@email.com,Phoenix,AZ,2022-12-24
+99,John,Lewis,john.lewis99@email.com,San Diego,CA,2023-01-14
+100,Christopher,Garcia,christopher.garcia100@email.com,Charlotte,NC,2023-07-11
+101,Karen,Martin,karen.martin101@email.com,Portland,OR,2023-06-26
+102,James,Perez,james.perez102@email.com,Boston,MA,2022-11-03
+103,Michael,Walker,michael.walker103@email.com,Phoenix,AZ,2022-09-28
+104,Linda,Lewis,linda.lewis104@email.com,Houston,TX,2023-07-21
+105,Elizabeth,Rodriguez,elizabeth.rodriguez105@email.com,San Jose,CA,2023-09-12
+106,Susan,Thompson,susan.thompson106@email.com,Austin,TX,2022-07-28
+107,Thomas,Taylor,thomas.taylor107@email.com,Seattle,WA,2022-09-15
+108,Patricia,Williams,patricia.williams108@email.com,Portland,OR,2023-03-10
+109,Sarah,Johnson,sarah.johnson109@email.com,New York,NY,2022-12-08
+110,David,Lee,david.lee110@email.com,Dallas,TX,2022-06-15
+111,Donald,Moore,donald.moore111@email.com,Miami,FL,2023-03-14
+112,Emily,Smith,emily.smith112@email.com,Houston,TX,2022-03-19
+113,Elizabeth,Moore,elizabeth.moore113@email.com,Los Angeles,CA,2023-01-14
+114,Donna,Moore,donna.moore114@email.com,Phoenix,AZ,2023-03-17
+115,David,Johnson,david.johnson115@email.com,San Jose,CA,2023-01-09
+116,Robert,Lewis,robert.lewis116@email.com,Jacksonville,FL,2022-08-04
+117,Jessica,Perez,jessica.perez117@email.com,Houston,TX,2022-12-29
+118,Emily,Lewis,emily.lewis118@email.com,Columbus,OH,2023-09-28
+119,Elizabeth,Robinson,elizabeth.robinson119@email.com,San Diego,CA,2022-06-16
+120,Barbara,Lewis,barbara.lewis120@email.com,Columbus,OH,2022-01-26
